@@ -1,0 +1,35 @@
+CI ID,CI Name,Category,File / Artifact Path,Version,Owner,Baseline,Status,Description
+SA-DOC-SCM-001,Project Title and Plan,Documentation,docs/SecureAgent_Project_Title_and_Plan.pdf,1.0.0,Robel Ermiyas,BL0,Baselined,"Initial project title, scope, objectives, team roles, and milestone plan."
+SA-DOC-SCM-002,Software Configuration Management Plan (SCMP),Documentation,docs/SecureAgent_SCMP.pdf,1.0.0,Robel Ermiyas,BL0,Baselined,"IEEE 828-2012 adapted SCMP defining CI identification, versioning, branching, and change control."
+SA-DOC-SCM-003,Configuration Identification and Naming Convention,Documentation,docs/SA-DOC-SCM-003_v1.0.pdf,1.0.0,Robel Ermiyas,BL0,Baselined,"Defines the 7 CI categories, ID scheme, naming rules, SemVer rules, and baseline structure."
+SA-DOC-SCM-004,Configuration Item (CI) Register,Documentation,docs/CI_Register.xlsx,1.0.0,Helen Lemessa,BL0,Baselined,"Master inventory of all project configuration items, owners, versions, and statuses."
+SA-DOC-SCM-005,Project README,Documentation,README.md,1.0.0,Helen Lemessa,BL0,Baselined,"Repository overview, setup instructions, folder structure, and team contribution guide."
+SA-DOC-SCM-006,Change Log,Documentation,docs/CHANGELOG.md,1.0.0,Helen Lemessa,BL0,In Review,"Chronological record of approved changes, baselines, and release versions."
+SA-DOC-SCM-007,Change Request Template,Documentation,docs/CR_TEMPLATE.md,1.0.0,Helen Lemessa,BL0,Baselined,"Standard form for submitting, evaluating, and approving configuration change requests."
+SA-DOC-SCM-008,PCA and FCA Audit Report,Documentation,docs/SA-DOC-AUD-001_v1.0.pdf,0.1.0,Helen Zelalem,BL2,Planned,Physical and Functional Configuration Audit report verifying final release completeness.
+SA-REQ-001,Software Requirements Specification (SRS),Requirements,docs/SA-REQ-001_SRS.md,1.0.0,Robel Ermiyas,BL0,Baselined,"Functional and non-functional requirements for login, service list, core action, and storage."
+SA-REQ-002,Role and Access Matrix,Requirements,docs/SA-REQ-002_Role_Matrix.md,1.0.0,Heaven Tadesse,BL0,Baselined,"Defines student, faculty, and admin permissions for academic service requests."
+SA-DES-001,System Architecture Overview,Design,docs/SA-DES-001_Architecture.md,1.0.0,Kaleab Birhanu,BL0,Baselined,"High-level component diagram and data flow between UI, backend service, and JSON store."
+SA-DES-002,UI Mockups and Wireframes,Design,docs/SA-DES-002_UI_Mockups.md,1.0.0,Haymanot Girma,BL0,Baselined,"Wireframes for the Login page, Main Academic Service List page, and Request Action view."
+SA-DES-003,JSON Data Schema Specification,Design,docs/SA-DES-003_Data_Schema.md,1.0.0,Heaven Tadesse,BL0,Baselined,"Schema definition for users, academic services, and submitted service request records."
+SA-SRC-FE-001,Login Page HTML,Source Code,src/frontend/login.html,0.1.0,Haymanot Girma,BL1,In Progress,Authentication interface allowing university users to sign in with role selection.
+SA-SRC-FE-002,Main Service List Page HTML,Source Code,src/frontend/index.html,0.1.0,Haymanot Girma,BL1,In Progress,Dashboard listing available university academic services and core request action form.
+SA-SRC-FE-003,Application Stylesheet,Source Code,src/frontend/styles.css,0.1.0,Haymanot Girma,BL1,In Progress,Responsive layout and clean academic styling for login and service list pages.
+SA-SRC-FE-004,Frontend Client Logic,Source Code,src/frontend/app.js,0.1.0,Haymanot Girma,BL1,In Progress,"Client-side form validation, login state handling, and API calls for service requests."
+SA-SRC-BE-001,Backend Application Server,Source Code,src/backend/app.py,0.1.0,Kaleab Birhanu,BL1,In Progress,"Core HTTP server exposing login, service listing, and academic request submission endpoints."
+SA-SRC-BE-002,Authentication and Role Guard,Source Code,src/backend/auth.py,0.1.0,Kaleab Birhanu,BL1,In Progress,Validates user credentials and enforces role-based access rules per request.
+SA-SRC-AI-001,Academic Service Request Handler,Source Code,src/backend/agent_service.py,0.1.0,Heaven Tadesse,BL1,In Progress,Processes the core functional action (transcript/enrollment request) with policy checks.
+SA-SRC-DB-001,Data Persistence Helper,Source Code,src/backend/storage.py,0.1.0,Heaven Tadesse,BL1,In Progress,"Reads and writes user, service, and request records to the local JSON database."
+SA-DB-001,Primary JSON Database,Data,src/data/secureagent_db.json,0.1.0,Heaven Tadesse,BL1,In Progress,"Structured JSON store holding seed users, academic services, and request logs."
+SA-DB-002,Seed Services Dataset,Data,src/data/seed_services.json,1.0.0,Heaven Tadesse,BL0,Baselined,"Initial catalog of university academic services (transcript, clearance, registration)."
+SA-TST-001,Test Plan and Cases,Testing,tests/SA-TST-001_Test_Plan.md,0.1.0,Helen Zelalem,BL1,In Progress,"Test scenarios covering login validation, role enforcement, and core service action."
+SA-TST-002,Authentication Unit Tests,Testing,tests/test_auth.py,0.1.0,Helen Zelalem,BL1,In Progress,Automated tests verifying valid/invalid login and unauthorized role rejection.
+SA-TST-003,Service Action Integration Tests,Testing,tests/test_service_action.py,0.1.0,Helen Zelalem,BL1,In Progress,End-to-end tests for submitting an academic service request and persisting to JSON.
+SA-CFG-001,Git Ignore Rules,Configuration,.gitignore,1.0.0,Helen Lemessa,BL0,Baselined,"Excludes Python cache, virtual environments, local logs, and temporary files."
+SA-CFG-002,Environment Variable Template,Configuration,.env.example,1.0.0,Helen Lemessa,BL0,Baselined,"Template configuration for server port, environment mode, and data file path."
+SA-CFG-003,Python Dependencies Manifest,Configuration,requirements.txt,1.0.0,Kaleab Birhanu,BL0,Baselined,Pinned runtime and test dependencies for reproducible local setup.
+SA-CFG-004,GitHub Pull Request Template,Configuration,.github/PULL_REQUEST_TEMPLATE.md,1.0.0,Helen Lemessa,BL0,Baselined,"PR checklist requiring linked CI IDs, review approval, and test verification."
+SA-CFG-005,GitHub Issue Templates,Configuration,.github/ISSUE_TEMPLATE/change_request.md,1.0.0,Helen Lemessa,BL0,Baselined,Structured GitHub issue template for Change Requests (CRs) and bug reports.
+SA-CFG-006,CI Verification Workflow,Configuration,.github/workflows/ci.yml,0.1.0,Helen Lemessa,BL1,In Progress,Automated GitHub Actions workflow running unit and integration tests on PRs.
+SA-REL-001,Release Package v1.0,Release,releases/v1.0/RELEASE_NOTES.md,1.0.0,Robel Ermiyas,BL1,Planned,"First functional release baseline (login, service list, core action, JSON DB)."
+SA-REL-002,Release Package v1.1,Release,releases/v1.1/RELEASE_NOTES.md,1.1.0,Robel Ermiyas,BL2,Planned,Post-change-request maintenance release incorporating approved CR updates.
