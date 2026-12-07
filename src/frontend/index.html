@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecureAgent — Academic Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <strong>SecureAgent</strong>
+      <span class="topbar-sub">University Academic Services</span>
+    </div>
+    <div class="user-bar">
+      <span id="user-badge"></span>
+      <button id="logout-btn" class="btn-secondary">Sign Out</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="panel">
+      <h2>Available Academic Services</h2>
+      <div id="services-list" class="services-list"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Submit Service Request</h2>
+      <form id="request-form">
+        <label for="service-select">Selected Service</label>
+        <select id="service-select" required></select>
+
+        <label for="request-notes">Justification / Notes</label>
+        <textarea id="request-notes" rows="3" placeholder="Enter brief reason for your request"></textarea>
+
+        <div id="request-feedback" class="feedback-msg" hidden></div>
+        <button type="submit" class="btn-primary">Submit Request</button>
+      </form>
+
+      <h3>Recent Requests</h3>
+      <ul id="requests-list" class="requests-list"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
