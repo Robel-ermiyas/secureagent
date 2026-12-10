@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": "ETS1152/15",
+      "name": "Robel Ermiyas",
+      "role": "student",
+      "password": "password123"
+    },
+    {
+      "id": "FAC001",
+      "name": "Dr. Amanuel T.",
+      "role": "faculty",
+      "password": "password123"
+    },
+    {
+      "id": "ADM001",
+      "name": "Registrar Admin",
+      "role": "admin",
+      "password": "password123"
+    }
+  ],
+  "services": [
+    {
+      "id": "SRV-001",
+      "name": "Official Transcript Request",
+      "category": "Records",
+      "allowed_roles": ["student", "admin"],
+      "description": "Request an official stamped academic transcript from the registrar."
+    },
+    {
+      "id": "SRV-002",
+      "name": "Course Add / Drop Request",
+      "category": "Registration",
+      "allowed_roles": ["student", "admin"],
+      "description": "Submit a semester course add or drop petition for advisor review."
+    },
+    {
+      "id": "SRV-003",
+      "name": "Academic Clearance Form",
+      "category": "Clearance",
+      "allowed_roles": ["student", "admin"],
+      "description": "Initiate departmental and library clearance verification."
+    },
+    {
+      "id": "SRV-004",
+      "name": "Grade Change Review",
+      "category": "Faculty",
+      "allowed_roles": ["faculty", "admin"],
+      "description": "Submit a formal grade revision request for departmental approval."
+    }
+  ],
+  "requests": []
+}
